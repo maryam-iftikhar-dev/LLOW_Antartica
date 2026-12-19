@@ -1,0 +1,712 @@
+area,date,source,method,km2,discard
+CWM,2017-01-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1414,False
+CWM,2017-01-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1032,False
+CWM,2017-01-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1149,False
+CWM,2017-01-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.06280000000000001,False
+CWM,2017-01-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1247,False
+CWM,2017-01-31,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1544,False
+CWM,2017-02-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1401,False
+CWM,2017-02-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.07740000000000001,False
+CWM,2017-02-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1547,False
+CWM,2017-02-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1552,False
+CWM,2017-03-02,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.154,False
+CWM,2017-03-08,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1552,False
+CWM,2017-03-14,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1331,False
+CWM,2017-03-20,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1519,False
+CWM,2017-03-26,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0728,True
+CWM,2017-04-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1466,False
+CWM,2017-04-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1539,False
+CWM,2017-04-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1416,False
+CWM,2017-04-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0364,True
+CWM,2017-04-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0979,False
+CWM,2018-01-02,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1374,False
+CWM,2018-01-08,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1398,False
+CWM,2018-01-14,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0443,True
+CWM,2018-01-20,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1476,False
+CWM,2018-01-26,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1627,False
+CWM,2018-02-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0476,True
+CWM,2018-02-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1552,False
+CWM,2018-02-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.15360000000000001,False
+CWM,2018-02-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.17370000000000002,False
+CWM,2018-02-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.16740000000000002,False
+CWM,2018-03-03,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1506,False
+CWM,2018-03-09,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1421,False
+CWM,2018-03-15,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0567,True
+CWM,2018-03-21,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.14070000000000002,False
+CWM,2018-03-27,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1338,False
+CWM,2018-04-02,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.13290000000000002,False
+CWM,2018-04-08,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1527,False
+CWM,2018-04-14,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.13190000000000002,False
+CWM,2018-04-20,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1038,False
+CWM,2018-04-26,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1463,False
+CWM,2019-01-03,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.13520000000000001,False
+CWM,2019-01-09,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.15380000000000002,False
+CWM,2019-01-15,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1436,False
+CWM,2019-01-21,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1446,False
+CWM,2019-01-27,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1341,False
+CWM,2019-02-02,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1376,False
+CWM,2019-02-08,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1474,False
+CWM,2019-02-14,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.14250000000000002,False
+CWM,2019-02-20,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0597,True
+CWM,2019-02-26,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.14300000000000002,False
+CWM,2019-03-04,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1264,False
+CWM,2019-03-10,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1333,False
+CWM,2019-03-16,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1189,False
+CWM,2019-03-22,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1428,False
+CWM,2019-03-28,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.14930000000000002,False
+CWM,2019-04-03,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.166,False
+CWM,2019-04-09,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.13290000000000002,False
+CWM,2019-04-15,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1522,False
+CWM,2019-04-21,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0531,True
+CWM,2019-04-27,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1499,False
+CWM,2020-01-04,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1302,False
+CWM,2020-01-10,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1472,False
+CWM,2020-01-16,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.16,False
+CWM,2020-01-22,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1605,False
+CWM,2020-01-28,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1882,False
+CWM,2020-02-03,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1512,False
+CWM,2020-02-09,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1577,False
+CWM,2020-02-15,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1568,False
+CWM,2020-02-21,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.16440000000000002,False
+CWM,2020-02-27,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1613,False
+CWM,2020-03-04,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.15380000000000002,False
+CWM,2020-03-10,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1584,False
+CWM,2020-03-16,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1424,False
+CWM,2020-03-22,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1539,False
+CWM,2020-03-28,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.068,True
+CWM,2020-04-03,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.15360000000000001,False
+CWM,2020-04-09,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0775,False
+CWM,2020-04-15,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.15860000000000002,False
+CWM,2020-04-21,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0682,False
+CWM,2020-04-27,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.11570000000000001,False
+CWM,2021-01-04,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1562,False
+CWM,2021-01-10,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.16690000000000002,False
+CWM,2021-01-16,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1618,False
+CWM,2021-01-22,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.15910000000000002,False
+CWM,2021-01-28,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1557,False
+CWM,2021-02-03,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1698,False
+CWM,2021-02-09,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.14500000000000002,False
+CWM,2021-02-15,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.16440000000000002,False
+CWM,2021-02-21,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.09040000000000001,False
+CWM,2021-02-27,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1461,False
+CWM,2021-03-05,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1318,False
+CWM,2021-03-11,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.08030000000000001,False
+CWM,2021-03-17,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1645,False
+CWM,2021-03-23,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1554,False
+CWM,2021-03-29,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1033,False
+CWM,2021-04-04,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1404,False
+CWM,2021-04-10,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.13470000000000001,False
+CWM,2021-04-16,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1358,False
+CWM,2021-04-22,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0603,True
+CWM,2021-04-28,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1459,False
+CWM,2017-01-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1967,False
+CWM,2017-01-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1563,False
+CWM,2017-01-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.22740000000000002,False
+CWM,2017-01-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.225,False
+CWM,2017-01-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.15380000000000002,False
+CWM,2017-01-31,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.21580000000000002,False
+CWM,2017-02-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1998,False
+CWM,2017-02-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.08940000000000001,True
+CWM,2017-02-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2165,False
+CWM,2017-02-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2083,False
+CWM,2017-03-02,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2194,False
+CWM,2017-03-08,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.187,False
+CWM,2017-03-14,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1645,False
+CWM,2017-03-20,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.19970000000000002,False
+CWM,2017-03-26,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2587,False
+CWM,2017-04-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.19940000000000002,False
+CWM,2017-04-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.22640000000000002,False
+CWM,2017-04-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.23470000000000002,False
+CWM,2017-04-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2101,False
+CWM,2017-04-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.24180000000000001,False
+CWM,2018-01-02,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.18580000000000002,False
+CWM,2018-01-08,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1897,False
+CWM,2018-01-14,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1149,False
+CWM,2018-01-20,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.19190000000000002,False
+CWM,2018-01-26,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2127,False
+CWM,2018-02-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1647,False
+CWM,2018-02-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1996,False
+CWM,2018-02-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1774,False
+CWM,2018-02-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2389,False
+CWM,2018-02-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2311,False
+CWM,2018-03-03,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2165,False
+CWM,2018-03-09,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2182,False
+CWM,2018-03-15,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2388,False
+CWM,2018-03-21,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.20090000000000002,False
+CWM,2018-03-27,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1585,False
+CWM,2018-04-02,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.19140000000000001,False
+CWM,2018-04-08,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2024,False
+CWM,2018-04-14,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1928,False
+CWM,2018-04-20,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2519,False
+CWM,2018-04-26,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2175,False
+CWM,2019-01-03,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1834,False
+CWM,2019-01-09,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.20120000000000002,False
+CWM,2019-01-15,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2066,False
+CWM,2019-01-21,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2146,False
+CWM,2019-01-27,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2033,False
+CWM,2019-02-02,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2064,False
+CWM,2019-02-08,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.21050000000000002,False
+CWM,2019-02-14,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2058,False
+CWM,2019-02-20,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.269,False
+CWM,2019-02-26,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1806,False
+CWM,2019-03-04,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.184,False
+CWM,2019-03-10,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.20550000000000002,False
+CWM,2019-03-16,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1637,False
+CWM,2019-03-22,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.21810000000000002,False
+CWM,2019-03-28,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.229,False
+CWM,2019-04-03,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.21980000000000002,False
+CWM,2019-04-09,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.21530000000000002,False
+CWM,2019-04-15,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2063,False
+CWM,2019-04-21,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.3668,False
+CWM,2019-04-27,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.22660000000000002,False
+CWM,2020-01-04,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1479,False
+CWM,2020-01-10,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.193,False
+CWM,2020-01-16,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2046,False
+CWM,2020-01-22,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.20020000000000002,False
+CWM,2020-01-28,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2194,False
+CWM,2020-02-03,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2237,False
+CWM,2020-02-09,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.22080000000000002,False
+CWM,2020-02-15,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.22710000000000002,False
+CWM,2020-02-21,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.24450000000000002,False
+CWM,2020-02-27,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.24480000000000002,False
+CWM,2020-03-04,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.226,False
+CWM,2020-03-10,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2472,False
+CWM,2020-03-16,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.18180000000000002,False
+CWM,2020-03-22,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.221,False
+CWM,2020-03-28,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2526,False
+CWM,2020-04-03,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2028,False
+CWM,2020-04-09,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.194,False
+CWM,2020-04-15,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.23420000000000002,False
+CWM,2020-04-21,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.30160000000000003,False
+CWM,2020-04-27,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2049,False
+CWM,2021-01-04,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2306,False
+CWM,2021-01-10,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2134,False
+CWM,2021-01-16,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2149,False
+CWM,2021-01-22,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.23120000000000002,False
+CWM,2021-01-28,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2378,False
+CWM,2021-02-03,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1993,False
+CWM,2021-02-09,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.22610000000000002,False
+CWM,2021-02-15,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.19840000000000002,False
+CWM,2021-02-21,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.24700000000000003,False
+CWM,2021-02-27,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2097,False
+CWM,2021-03-05,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1879,False
+CWM,2021-03-11,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.22110000000000002,False
+CWM,2021-03-17,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2086,False
+CWM,2021-03-23,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.21960000000000002,False
+CWM,2021-03-29,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1114,False
+CWM,2021-04-04,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1705,False
+CWM,2021-04-10,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2058,False
+CWM,2021-04-16,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2025,False
+CWM,2021-04-22,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.1451,False
+CWM,2021-04-28,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.154,False
+CWM,2021-01-17,S2 reference,reference,0.42800000000000005,False
+CWM,2021-03-14,S2 reference,reference,0.0227,False
+LH,2017-01-04,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.018000000000000002,False
+LH,2017-01-16,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0134,True
+LH,2017-01-22,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.171,False
+LH,2017-01-28,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.2003,False
+LH,2017-02-03,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0219,True
+LH,2017-02-09,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0694,False
+LH,2017-02-15,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.043000000000000003,False
+LH,2017-02-21,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1436,False
+LH,2017-02-27,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0451,True
+LH,2017-03-05,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.12150000000000001,False
+LH,2017-03-11,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0932,False
+LH,2017-03-17,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.084,False
+LH,2017-03-23,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0629,False
+LH,2017-03-29,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1136,False
+LH,2017-04-04,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.6885,False
+LH,2017-04-10,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.024200000000000003,False
+LH,2017-04-16,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0224,False
+LH,2017-04-22,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0395,False
+LH,2017-04-28,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.07880000000000001,False
+LH,2018-01-05,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.014100000000000001,False
+LH,2018-01-11,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0356,False
+LH,2018-01-17,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0105,False
+LH,2018-01-23,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0118,False
+LH,2018-01-29,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0047,True
+LH,2018-02-04,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0177,False
+LH,2018-02-10,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.005200000000000001,True
+LH,2018-02-16,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.137,False
+LH,2018-02-22,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0219,True
+LH,2018-02-28,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.07350000000000001,False
+LH,2018-03-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0726,False
+LH,2018-03-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0395,False
+LH,2018-03-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1296,False
+LH,2018-03-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1456,False
+LH,2018-03-30,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.12090000000000001,False
+LH,2018-04-05,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1257,False
+LH,2018-04-11,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0049,True
+LH,2018-04-17,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.016,False
+LH,2018-04-23,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.017400000000000002,False
+LH,2018-04-29,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.009600000000000001,False
+LH,2019-01-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.013000000000000001,False
+LH,2019-01-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0097,True
+LH,2019-01-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0916,False
+LH,2019-01-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.16790000000000002,False
+LH,2019-01-30,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.12940000000000002,False
+LH,2019-02-05,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0436,True
+LH,2019-02-11,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.11040000000000001,False
+LH,2019-02-17,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0906,False
+LH,2019-02-23,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0717,False
+LH,2019-03-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0234,True
+LH,2019-03-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1305,False
+LH,2019-03-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0402,False
+LH,2019-03-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.07010000000000001,False
+LH,2019-03-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.028900000000000002,False
+LH,2019-03-31,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0102,True
+LH,2019-04-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.049,False
+LH,2019-04-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0499,False
+LH,2019-04-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0316,False
+LH,2019-04-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.055400000000000005,False
+LH,2020-01-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0091,False
+LH,2020-01-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0091,False
+LH,2020-01-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0125,False
+LH,2020-01-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.004200000000000001,True
+LH,2020-01-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.020900000000000002,False
+LH,2020-02-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0833,False
+LH,2020-02-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.113,False
+LH,2020-02-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.10020000000000001,False
+LH,2020-02-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.07150000000000001,False
+LH,2020-03-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0661,False
+LH,2020-03-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.094,False
+LH,2020-03-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1479,False
+LH,2020-03-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0716,False
+LH,2020-03-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0344,False
+LH,2020-04-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0543,False
+LH,2020-04-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0521,False
+LH,2020-04-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0233,False
+LH,2020-04-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0172,False
+LH,2020-04-30,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0241,False
+LH,2021-01-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.013800000000000002,False
+LH,2021-01-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0135,False
+LH,2021-01-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0039000000000000003,True
+LH,2021-01-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0184,False
+LH,2021-01-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0627,False
+LH,2021-01-31,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.038,False
+LH,2021-02-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.026500000000000003,False
+LH,2021-02-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.038900000000000004,False
+LH,2021-02-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0239,False
+LH,2021-02-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.026500000000000003,False
+LH,2021-03-02,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0201,False
+LH,2021-03-08,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.034800000000000005,False
+LH,2021-03-14,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.027600000000000003,False
+LH,2021-03-20,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0517,False
+LH,2021-03-26,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0329,False
+LH,2021-04-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0067,True
+LH,2021-04-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.022000000000000002,False
+LH,2021-04-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.031,False
+LH,2021-04-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.025,False
+LH,2021-04-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0473,False
+LH,2017-01-04,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",1.844,False
+LH,2017-01-16,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",2.0811,False
+LH,2017-01-22,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",3.5268,False
+LH,2017-01-28,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",3.4641,False
+LH,2017-02-03,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.3058000000000005,False
+LH,2017-02-09,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.5873,False
+LH,2017-02-15,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.9547,False
+LH,2017-02-21,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.5604000000000005,False
+LH,2017-02-27,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.0959,False
+LH,2017-03-05,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.8019,False
+LH,2017-03-11,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.1555,False
+LH,2017-03-17,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.0671,False
+LH,2017-03-23,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.0843,False
+LH,2017-03-29,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.7035,False
+LH,2017-04-04,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.250900000000001,False
+LH,2017-04-10,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.4272,False
+LH,2017-04-16,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.4531,False
+LH,2017-04-22,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.4458,False
+LH,2017-04-28,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.3376,False
+LH,2018-01-05,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.2410000000000005,False
+LH,2018-01-11,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.0027,False
+LH,2018-01-17,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.0556,False
+LH,2018-01-23,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",3.5505,False
+LH,2018-01-29,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.7819,False
+LH,2018-02-04,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.1548,False
+LH,2018-02-10,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.4830000000000005,False
+LH,2018-02-16,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.9065,False
+LH,2018-02-22,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.0922,False
+LH,2018-02-28,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.73,False
+LH,2018-03-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.7298,False
+LH,2018-03-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.4181,False
+LH,2018-03-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.9553,False
+LH,2018-03-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.0642000000000005,False
+LH,2018-03-30,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.2241,False
+LH,2018-04-05,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.187,False
+LH,2018-04-11,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.6816,False
+LH,2018-04-17,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.6069,False
+LH,2018-04-23,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.5458,False
+LH,2018-04-29,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.6445,False
+LH,2019-01-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.4311,False
+LH,2019-01-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.5886000000000005,False
+LH,2019-01-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",3.1717,False
+LH,2019-01-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.6134,False
+LH,2019-01-30,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.0612,False
+LH,2019-02-05,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.484100000000001,False
+LH,2019-02-11,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.3056,False
+LH,2019-02-17,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.514,False
+LH,2019-02-23,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.4116,False
+LH,2019-03-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.2597000000000005,False
+LH,2019-03-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.8232,False
+LH,2019-03-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.3654,False
+LH,2019-03-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.1807,False
+LH,2019-03-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.5659,False
+LH,2019-03-31,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.764600000000001,False
+LH,2019-04-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.6028,False
+LH,2019-04-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.5275,False
+LH,2019-04-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.5697,False
+LH,2019-04-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.4623,False
+LH,2020-01-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.596500000000001,False
+LH,2020-01-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.6161,False
+LH,2020-01-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.5612,False
+LH,2020-01-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",2.6676,False
+LH,2020-01-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",2.1085000000000003,False
+LH,2020-02-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",3.2814,False
+LH,2020-02-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",3.3528000000000002,False
+LH,2020-02-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.0234000000000005,False
+LH,2020-02-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.2814000000000005,False
+LH,2020-03-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.495,False
+LH,2020-03-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.811100000000001,False
+LH,2020-03-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.0557,False
+LH,2020-03-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.5337000000000005,False
+LH,2020-03-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.7099,False
+LH,2020-04-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.7321,False
+LH,2020-04-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.6324000000000005,False
+LH,2020-04-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.6887,False
+LH,2020-04-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.7248,False
+LH,2020-04-30,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.7617,False
+LH,2021-01-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.8273,False
+LH,2021-01-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.7259,False
+LH,2021-01-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.3076,False
+LH,2021-01-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.399100000000001,False
+LH,2021-01-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.623,False
+LH,2021-01-31,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.6638,False
+LH,2021-02-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.3068,False
+LH,2021-02-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.2215,False
+LH,2021-02-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.308,False
+LH,2021-02-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.2845,False
+LH,2021-03-02,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.3509,False
+LH,2021-03-08,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.3754,False
+LH,2021-03-14,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.4471,False
+LH,2021-03-20,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.1639,False
+LH,2021-03-26,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.504700000000001,False
+LH,2021-04-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",1.1585,True
+LH,2021-04-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.4443,False
+LH,2021-04-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.548500000000001,False
+LH,2021-04-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.5088,False
+LH,2021-04-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.4671,False
+LH,2017-01-08,S2 reference,reference,0.1512,False
+LH,2018-01-13,S2 reference,reference,0.0649,False
+LH,2018-02-02,S2 reference,reference,0.013600000000000001,False
+LH,2019-01-13,S2 reference,reference,0.0403,False
+LH,2020-02-17,S2 reference,reference,0.0684,False
+LH,2020-02-27,S2 reference,reference,0.1905,False
+LH,2021-01-12,S2 reference,reference,0.0112,False
+LH,2021-01-22,S2 reference,reference,0.0233,False
+SO,2019-02-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.11510000000000001,False
+SO,2019-03-02,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.23370000000000002,False
+SO,2019-03-08,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1375,False
+SO,2019-03-14,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.1293,False
+SO,2019-03-26,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0594,False
+SO,2019-04-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0217,False
+SO,2019-04-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.009300000000000001,False
+SO,2019-04-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.009000000000000001,False
+SO,2019-04-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.008400000000000001,False
+SO,2019-04-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0076,False
+SO,2020-01-02,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.14650000000000002,False
+SO,2020-01-08,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.2265,False
+SO,2020-01-14,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0693,True
+SO,2020-01-20,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.26680000000000004,False
+SO,2020-01-26,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.2451,False
+SO,2020-02-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.10740000000000001,False
+SO,2020-02-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0393,False
+SO,2020-02-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.061200000000000004,False
+SO,2020-02-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0219,False
+SO,2020-02-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0396,False
+SO,2020-03-02,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0193,False
+SO,2020-03-08,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0152,False
+SO,2020-03-14,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0149,False
+SO,2020-03-20,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0103,False
+SO,2020-03-26,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0076,False
+SO,2020-04-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0044,False
+SO,2020-04-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0056,False
+SO,2020-04-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0053,False
+SO,2020-04-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.004200000000000001,False
+SO,2020-04-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.006200000000000001,False
+SO,2021-01-02,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0601,False
+SO,2021-01-08,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0281,True
+SO,2021-01-14,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0732,False
+SO,2021-01-26,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.053700000000000005,False
+SO,2021-02-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.10400000000000001,False
+SO,2021-02-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0575,False
+SO,2021-02-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0618,False
+SO,2021-02-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.038,False
+SO,2021-02-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0582,False
+SO,2021-03-03,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0572,False
+SO,2021-03-09,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.037700000000000004,False
+SO,2021-03-15,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.040100000000000004,False
+SO,2021-03-21,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0142,False
+SO,2021-03-27,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0115,False
+SO,2021-04-02,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0083,False
+SO,2021-04-08,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0079,False
+SO,2021-04-14,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0059,False
+SO,2021-04-20,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0076,False
+SO,2021-04-26,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0066,False
+SO,2019-02-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.8933000000000001,False
+SO,2019-03-02,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.8046000000000001,False
+SO,2019-03-08,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.8280000000000001,False
+SO,2019-03-14,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.7313000000000001,False
+SO,2019-03-26,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.6603,False
+SO,2019-04-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.5951000000000001,False
+SO,2019-04-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.4751,False
+SO,2019-04-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.40490000000000004,False
+SO,2019-04-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.30410000000000004,False
+SO,2019-04-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.301,False
+SO,2020-01-02,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",1.3212000000000002,False
+SO,2020-01-08,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",1.2194,False
+SO,2020-01-14,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",1.1931,False
+SO,2020-01-20,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",1.1392,False
+SO,2020-01-26,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",1.1007,False
+SO,2020-02-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",1.0712000000000002,False
+SO,2020-02-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",1.0822,False
+SO,2020-02-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.912,False
+SO,2020-02-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.7744000000000001,False
+SO,2020-02-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.7664000000000001,False
+SO,2020-03-02,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.6374000000000001,False
+SO,2020-03-08,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.5547000000000001,False
+SO,2020-03-14,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.5032,False
+SO,2020-03-20,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.45570000000000005,False
+SO,2020-03-26,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.378,False
+SO,2020-04-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.3148,False
+SO,2020-04-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2656,False
+SO,2020-04-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.3083,False
+SO,2020-04-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2786,False
+SO,2020-04-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.28450000000000003,False
+SO,2021-01-02,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.9676,False
+SO,2021-01-08,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.9305,False
+SO,2021-01-14,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.798,False
+SO,2021-01-26,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.8648,False
+SO,2021-02-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.8651000000000001,False
+SO,2021-02-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.7943,False
+SO,2021-02-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.8081,False
+SO,2021-02-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.7724000000000001,False
+SO,2021-02-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.7621,False
+SO,2021-03-03,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.7811,False
+SO,2021-03-09,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.7662,False
+SO,2021-03-15,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.7918000000000001,False
+SO,2021-03-21,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.6688000000000001,False
+SO,2021-03-27,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.5539000000000001,False
+SO,2021-04-02,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.49000000000000005,False
+SO,2021-04-08,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.3941,False
+SO,2021-04-14,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2763,False
+SO,2021-04-20,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2687,False
+SO,2021-04-26,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",0.2927,False
+SO,2017-01-26,S2 reference,reference,1.0434,False
+SO,2018-01-11,S2 reference,reference,0.7456,False
+SO,2018-01-28,S2 reference,reference,0.596,False
+SO,2019-01-31,S2 reference,reference,0.9287000000000001,False
+SO,2020-01-26,S2 reference,reference,1.0953000000000002,False
+SO,2020-02-25,S2 reference,reference,0.8393,False
+SO,2021-01-20,S2 reference,reference,0.26890000000000003,False
+SO,2021-03-01,S2 reference,reference,0.8706,False
+VH,2017-01-04,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.7011000000000001,False
+VH,2017-01-16,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.5844,False
+VH,2017-01-22,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.8524,False
+VH,2017-01-28,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.8231,False
+VH,2017-02-03,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.7387,False
+VH,2017-02-09,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.0295,False
+VH,2017-02-15,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.9756,False
+VH,2017-02-21,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.7184000000000001,False
+VH,2017-02-27,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.3760000000000001,False
+VH,2017-03-05,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.3744,False
+VH,2017-03-11,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.5026000000000002,False
+VH,2017-03-17,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.1967,False
+VH,2017-03-23,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.0688,False
+VH,2017-03-29,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.0923,False
+VH,2017-04-04,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0,True
+VH,2017-04-10,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.6152000000000001,False
+VH,2017-04-16,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.5519000000000001,False
+VH,2017-04-22,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.45,False
+VH,2017-04-28,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0,True
+VH,2018-01-05,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.0,True
+VH,2018-01-11,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.7099000000000001,False
+VH,2018-01-17,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.9478000000000001,False
+VH,2018-01-23,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.42960000000000004,False
+VH,2018-01-29,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.45580000000000004,False
+VH,2018-02-04,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.6687000000000001,False
+VH,2018-02-10,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.4913,False
+VH,2018-02-16,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.7827000000000001,False
+VH,2018-02-22,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.48460000000000003,False
+VH,2018-02-28,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.8597,False
+VH,2018-03-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.7684000000000001,False
+VH,2018-03-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.7621,False
+VH,2018-03-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.7853,False
+VH,2018-03-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.7863,False
+VH,2018-03-30,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.6063000000000001,False
+VH,2018-04-05,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.48760000000000003,False
+VH,2018-04-11,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.3825,False
+VH,2018-04-17,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.38130000000000003,False
+VH,2018-04-23,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.27990000000000004,False
+VH,2018-04-29,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.28800000000000003,False
+VH,2019-01-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.44380000000000003,False
+VH,2019-01-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.4746,False
+VH,2019-01-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.6885,False
+VH,2019-01-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.0267,False
+VH,2019-01-30,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.155,False
+VH,2019-02-05,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.1192,False
+VH,2019-02-11,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.0861,False
+VH,2019-02-17,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.46080000000000004,True
+VH,2019-02-23,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.7608000000000001,False
+VH,2019-03-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.3926,True
+VH,2019-03-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.4687000000000001,False
+VH,2019-03-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.7068,False
+VH,2019-03-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.5452000000000001,False
+VH,2019-03-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.3096,False
+VH,2019-03-31,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.2770000000000001,False
+VH,2019-04-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.1289,False
+VH,2019-04-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.6179,False
+VH,2019-04-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.504,False
+VH,2019-04-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.3851,False
+VH,2020-01-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.5069,False
+VH,2020-01-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.6148,False
+VH,2020-01-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.455,False
+VH,2020-01-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.4423,False
+VH,2020-01-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.7592,False
+VH,2020-02-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",2.0683000000000002,False
+VH,2020-02-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",2.0206,False
+VH,2020-02-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",2.5058000000000002,False
+VH,2020-02-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",2.1365000000000003,False
+VH,2020-03-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",2.4028,False
+VH,2020-03-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",2.3774,False
+VH,2020-03-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",2.467,False
+VH,2020-03-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.9498000000000002,False
+VH,2020-03-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.8015,False
+VH,2020-04-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.0988,False
+VH,2020-04-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.8044,False
+VH,2020-04-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.7722,False
+VH,2020-04-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.5709000000000001,False
+VH,2020-04-30,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.6511,False
+VH,2021-01-01,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.4711,False
+VH,2021-01-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.5292,False
+VH,2021-01-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.2228,True
+VH,2021-01-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.7866000000000001,False
+VH,2021-01-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.2790000000000001,False
+VH,2021-01-31,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.3288,False
+VH,2021-02-06,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.3030000000000002,False
+VH,2021-02-12,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.4519,False
+VH,2021-02-18,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.9506000000000001,False
+VH,2021-02-24,S1,"A0 paper: RF[HH,angle]->water AND hard mask",2.1071,False
+VH,2021-03-02,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.8289000000000001,True
+VH,2021-03-08,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.9938,False
+VH,2021-03-14,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.9223000000000001,False
+VH,2021-03-20,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.8495000000000001,False
+VH,2021-03-26,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.4815,False
+VH,2021-04-07,S1,"A0 paper: RF[HH,angle]->water AND hard mask",1.0048000000000001,False
+VH,2021-04-13,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.9289000000000001,False
+VH,2021-04-19,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.5162,False
+VH,2021-04-25,S1,"A0 paper: RF[HH,angle]->water AND hard mask",0.3249,False
+VH,2017-01-04,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.2228,False
+VH,2017-01-16,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.794300000000001,False
+VH,2017-01-22,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",9.5716,False
+VH,2017-01-28,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",6.9638,False
+VH,2017-02-03,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",7.6444,False
+VH,2017-02-09,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.084900000000001,False
+VH,2017-02-15,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.836,False
+VH,2017-02-21,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",9.427,False
+VH,2017-02-27,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.4334,False
+VH,2017-03-05,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.1876,False
+VH,2017-03-11,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.1433,False
+VH,2017-03-17,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.139000000000001,False
+VH,2017-03-23,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.2569,False
+VH,2017-03-29,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.4009,False
+VH,2017-04-04,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.8008,False
+VH,2017-04-10,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.8535,False
+VH,2017-04-16,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.2697,False
+VH,2017-04-22,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.088000000000001,False
+VH,2017-04-28,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.278,False
+VH,2018-01-05,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.9786,False
+VH,2018-01-11,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",6.976500000000001,False
+VH,2018-01-17,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",6.868200000000001,False
+VH,2018-01-23,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.5054,False
+VH,2018-01-29,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",7.2010000000000005,False
+VH,2018-02-04,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",6.2361,False
+VH,2018-02-10,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",6.9844,False
+VH,2018-02-16,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",8.6719,False
+VH,2018-02-22,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.910400000000001,False
+VH,2018-02-28,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.842600000000001,False
+VH,2018-03-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.6693,False
+VH,2018-03-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.3429,False
+VH,2018-03-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.100900000000001,False
+VH,2018-03-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.2321,False
+VH,2018-03-30,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.581000000000001,False
+VH,2018-04-05,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.396700000000001,False
+VH,2018-04-11,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",13.7438,False
+VH,2018-04-17,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",13.1134,False
+VH,2018-04-23,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.563400000000001,False
+VH,2018-04-29,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.1639,False
+VH,2019-01-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.8478,False
+VH,2019-01-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.5543000000000005,False
+VH,2019-01-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",6.0071,False
+VH,2019-01-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",7.4975000000000005,False
+VH,2019-01-30,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",7.725300000000001,False
+VH,2019-02-05,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.9829,False
+VH,2019-02-11,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.9605,False
+VH,2019-02-17,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.7386,False
+VH,2019-02-23,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.751100000000001,False
+VH,2019-03-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.774600000000001,False
+VH,2019-03-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.2612,False
+VH,2019-03-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.8831,False
+VH,2019-03-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.9846,False
+VH,2019-03-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.9132,False
+VH,2019-03-31,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",15.8991,False
+VH,2019-04-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",15.343300000000001,False
+VH,2019-04-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",13.047400000000001,False
+VH,2019-04-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",14.915600000000001,False
+VH,2019-04-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",13.3884,False
+VH,2020-01-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",2.9656000000000002,False
+VH,2020-01-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",9.9115,False
+VH,2020-01-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.4377,False
+VH,2020-01-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.7415,False
+VH,2020-01-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",5.8792,False
+VH,2020-02-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",9.4821,False
+VH,2020-02-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",9.7026,False
+VH,2020-02-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",9.7797,False
+VH,2020-02-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.0103,False
+VH,2020-03-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.039900000000001,False
+VH,2020-03-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.2833,False
+VH,2020-03-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",13.7439,False
+VH,2020-03-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",15.043000000000001,False
+VH,2020-03-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",15.307300000000001,False
+VH,2020-04-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",14.4074,False
+VH,2020-04-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",14.551,False
+VH,2020-04-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",14.665600000000001,False
+VH,2020-04-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",14.914200000000001,False
+VH,2020-04-30,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",14.4261,False
+VH,2021-01-01,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.8233,False
+VH,2021-01-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",2.5037000000000003,True
+VH,2021-01-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.8164,False
+VH,2021-01-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",4.2296000000000005,False
+VH,2021-01-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",6.4798,False
+VH,2021-01-31,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",6.5709,False
+VH,2021-02-06,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",8.1661,False
+VH,2021-02-12,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.8366,False
+VH,2021-02-18,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.0591,False
+VH,2021-02-24,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",10.023900000000001,False
+VH,2021-03-02,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.943900000000001,False
+VH,2021-03-08,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.558300000000001,False
+VH,2021-03-14,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.801400000000001,False
+VH,2021-03-20,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.8848,False
+VH,2021-03-26,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.282,False
+VH,2021-04-07,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",12.1995,False
+VH,2021-04-13,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",13.7979,False
+VH,2021-04-19,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",13.249,False
+VH,2021-04-25,S1,"S1 scene-adaptive Otsu (whole scene) replaces the RF, AND potential mask",11.4801,False
+VH,2017-01-08,S2 reference,reference,2.2644,False
+VH,2018-01-13,S2 reference,reference,1.7904,False
+VH,2018-02-02,S2 reference,reference,2.0058000000000002,False
+VH,2019-01-13,S2 reference,reference,2.0618000000000003,False
+VH,2019-02-12,S2 reference,reference,3.2537000000000003,False
+VH,2020-02-17,S2 reference,reference,6.903300000000001,False
+VH,2020-02-27,S2 reference,reference,7.7178,False
+VH,2021-01-12,S2 reference,reference,2.7576,False
+VH,2021-02-11,S2 reference,reference,0.0,False

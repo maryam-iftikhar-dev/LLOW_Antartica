@@ -1,0 +1,33 @@
+| item                                                          |   paper_acc |   paper_f1 |   paper_miou |   ours_acc |   ours_f1_water |   ours_f1_macro |   ours_miou |   paper_r2 |   ours_r2 |
+|:--------------------------------------------------------------|------------:|-----------:|-------------:|-----------:|----------------:|----------------:|------------:|-----------:|----------:|
+| U-Net land cover, paper protocol (augment, then split)        |        0.93 |       0.9  |         0.82 |      0.949 |           0.579 |           0.828 |       0.742 |    nan     |   nan     |
+| U-Net land cover, strict: unseen patches                      |        0.93 |       0.9  |         0.82 |      0.934 |           0.178 |           0.67  |       0.602 |    nan     |   nan     |
+| U-Net land cover, strict: unseen area                         |        0.93 |       0.9  |         0.82 |      0.891 |           0.049 |           0.575 |       0.504 |    nan     |   nan     |
+| LLOW model (paper method), paper protocol                     |        0.94 |       0.89 |         0.81 |      0.98  |           0.126 |           0.558 |       0.523 |    nan     |   nan     |
+| LLOW, Otsu + paper mask (baseline), paper protocol            |        0.94 |       0.89 |         0.81 |      0.972 |           0.242 |           0.614 |       0.554 |    nan     |   nan     |
+| LLOW model (round-2 improvement S1, primary), paper protocol  |        0.94 |       0.89 |         0.81 |      0.974 |           0.233 |           0.61  |       0.553 |    nan     |   nan     |
+| LLOW model (round-2 R4 seeded growth), paper protocol         |        0.94 |       0.89 |         0.81 |      0.973 |           0.243 |           0.615 |       0.556 |    nan     |   nan     |
+| LLOW model (round-2 calibrated RF H+), paper protocol         |        0.94 |       0.89 |         0.81 |      0.977 |           0.604 |           0.796 |       0.704 |    nan     |   nan     |
+| LLOW model (paper method), strict protocol                    |        0.94 |       0.89 |         0.81 |      0.977 |           0.04  |           0.514 |       0.498 |    nan     |   nan     |
+| LLOW, Otsu + paper mask (baseline), strict protocol           |        0.94 |       0.89 |         0.81 |      0.953 |           0.352 |           0.664 |       0.583 |    nan     |   nan     |
+| LLOW model (round-2 improvement S1, primary), strict protocol |        0.94 |       0.89 |         0.81 |      0.961 |           0.379 |           0.679 |       0.597 |    nan     |   nan     |
+| LLOW model (round-2 R4 seeded growth), strict protocol        |        0.94 |       0.89 |         0.81 |      0.961 |           0.387 |           0.683 |       0.6   |    nan     |   nan     |
+| LLOW model (round-2 calibrated RF H+), strict protocol        |        0.94 |       0.89 |         0.81 |      0.945 |           0.244 |           0.608 |       0.542 |    nan     |   nan     |
+| LH mIoU, before potential mask                                |      nan    |     nan    |         0.29 |    nan     |         nan     |         nan     |       0.507 |    nan     |   nan     |
+| LH mIoU, after potential mask                                 |      nan    |     nan    |         0.74 |    nan     |         nan     |         nan     |       0.532 |    nan     |   nan     |
+| CWM LLOW mIoU, paper method, paper protocol                   |      nan    |     nan    |         0.82 |    nan     |         nan     |         nan     |       0.5   |    nan     |   nan     |
+| CWM LLOW mIoU, paper method, strict protocol                  |      nan    |     nan    |         0.82 |    nan     |         nan     |         nan     |       0.5   |    nan     |   nan     |
+| LH LLOW mIoU, paper method, paper protocol                    |      nan    |     nan    |         0.81 |    nan     |         nan     |         nan     |       0.532 |    nan     |   nan     |
+| LH LLOW mIoU, paper method, strict protocol                   |      nan    |     nan    |         0.81 |    nan     |         nan     |         nan     |       0.507 |    nan     |   nan     |
+| VH LLOW mIoU, paper method, paper protocol                    |      nan    |     nan    |         0.83 |    nan     |         nan     |         nan     |       0.507 |    nan     |   nan     |
+| VH LLOW mIoU, paper method, strict protocol                   |      nan    |     nan    |         0.83 |    nan     |         nan     |         nan     |       0.486 |    nan     |   nan     |
+| SO LLOW mIoU, paper method, paper protocol                    |      nan    |     nan    |         0.9  |    nan     |         nan     |         nan     |       0.552 |    nan     |   nan     |
+| SO LLOW mIoU, paper method, strict protocol                   |      nan    |     nan    |         0.9  |    nan     |         nan     |         nan     |       0.491 |    nan     |   nan     |
+| CWM mean R² (area vs NDD, decline), A0                        |      nan    |     nan    |       nan    |    nan     |         nan     |         nan     |     nan     |      0.708 |     0.564 |
+| CWM mean R² (area vs NDD, decline), S1                        |      nan    |     nan    |       nan    |    nan     |         nan     |         nan     |     nan     |      0.708 |     0.458 |
+| LH mean R² (area vs NDD, decline), A0                         |      nan    |     nan    |       nan    |    nan     |         nan     |         nan     |     nan     |      0.816 |     0.702 |
+| LH mean R² (area vs NDD, decline), S1                         |      nan    |     nan    |       nan    |    nan     |         nan     |         nan     |     nan     |      0.816 |     0.784 |
+| VH mean R² (area vs NDD, decline), A0                         |      nan    |     nan    |       nan    |    nan     |         nan     |         nan     |     nan     |      0.806 |     0.8   |
+| VH mean R² (area vs NDD, decline), S1                         |      nan    |     nan    |       nan    |    nan     |         nan     |         nan     |     nan     |      0.806 |     0.906 |
+| SO mean R² (area vs NDD, decline), A0                         |      nan    |     nan    |       nan    |    nan     |         nan     |         nan     |     nan     |      0.875 |     0.69  |
+| SO mean R² (area vs NDD, decline), S1                         |      nan    |     nan    |       nan    |    nan     |         nan     |         nan     |     nan     |      0.875 |     0.94  |

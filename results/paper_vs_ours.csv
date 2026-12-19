@@ -1,0 +1,32 @@
+item,paper_acc,paper_f1,paper_miou,ours_acc,ours_f1_water,ours_f1_macro,ours_miou,paper_r2,ours_r2
+"U-Net land cover, paper protocol (augment, then split)",0.93,0.9,0.82,0.9489853411333657,0.5786172803069431,0.82780830200574,0.7418251019076259,,
+"U-Net land cover, strict: unseen patches",0.93,0.9,0.82,0.9339582144990176,0.17814361305353668,0.6699992288983955,0.602385968225464,,
+"U-Net land cover, strict: unseen area",0.93,0.9,0.82,0.8907650127732264,0.048790603525643766,0.5747478161677715,0.5035538366560439,,
+"LLOW model (paper method), paper protocol",0.94,0.89,0.81,0.9795706752878371,0.12625413668119975,0.5579593228272506,0.5234605428937442,,
+"LLOW, Otsu + paper mask (baseline), paper protocol",0.94,0.89,0.81,0.9715661653241889,0.24171108982075157,0.6136112655543541,0.5544531095061571,,
+"LLOW model (round-2 improvement S1, primary), paper protocol",0.94,0.89,0.81,0.9738073298577218,0.23254642291636676,0.6096113617156015,0.5526372103578818,,
+"LLOW model (round-2 R4 seeded growth), paper protocol",0.94,0.89,0.81,0.9731680498798049,0.24326711581426763,0.614804499280354,0.5557644180150214,,
+"LLOW model (round-2 calibrated RF H+), paper protocol",0.94,0.89,0.81,0.9768867433536529,0.6036175982728206,0.795856957540553,0.704372556966859,,
+"LLOW model (paper method), strict protocol",0.94,0.89,0.81,0.9767009775579566,0.03966385703799327,0.5139356471237071,0.4984614767984116,,
+"LLOW, Otsu + paper mask (baseline), strict protocol",0.94,0.89,0.81,0.953175044499352,0.35181556587934765,0.6637628687135935,0.5830143914375668,,
+"LLOW model (round-2 improvement S1, primary), strict protocol",0.94,0.89,0.81,0.9608460971834528,0.37898858456383683,0.6793871974684981,0.5970851295720916,,
+"LLOW model (round-2 R4 seeded growth), strict protocol",0.94,0.89,0.81,0.9610892814978189,0.38700127704036225,0.6834541018180239,0.6002659988420944,,
+"LLOW model (round-2 calibrated RF H+), strict protocol",0.94,0.89,0.81,0.9453311221574379,0.24397348631216004,0.6078068438015484,0.5418897829964371,,
+"LH mIoU, before potential mask",,,0.29,,,,0.5067332797081947,,
+"LH mIoU, after potential mask",,,0.74,,,,0.5316820141882594,,
+"CWM LLOW mIoU, paper method, paper protocol",,,0.82,,,,0.4997486933247649,,
+"CWM LLOW mIoU, paper method, strict protocol",,,0.82,,,,0.5003585483294403,,
+"LH LLOW mIoU, paper method, paper protocol",,,0.81,,,,0.5316820141882594,,
+"LH LLOW mIoU, paper method, strict protocol",,,0.81,,,,0.5068286264104361,,
+"VH LLOW mIoU, paper method, paper protocol",,,0.83,,,,0.5073367050066002,,
+"VH LLOW mIoU, paper method, strict protocol",,,0.83,,,,0.4855739585504468,,
+"SO LLOW mIoU, paper method, paper protocol",,,0.9,,,,0.5523308951892771,,
+"SO LLOW mIoU, paper method, strict protocol",,,0.9,,,,0.49061372769417577,,
+"CWM mean R² (area vs NDD, decline), A0",,,,,,,,0.708,0.5641921482821535
+"CWM mean R² (area vs NDD, decline), S1",,,,,,,,0.708,0.4576666874332403
+"LH mean R² (area vs NDD, decline), A0",,,,,,,,0.8160000000000001,0.7018640699890517
+"LH mean R² (area vs NDD, decline), S1",,,,,,,,0.8160000000000001,0.7842724526828948
+"VH mean R² (area vs NDD, decline), A0",,,,,,,,0.806,0.7999401366930896
+"VH mean R² (area vs NDD, decline), S1",,,,,,,,0.806,0.9060221997001509
+"SO mean R² (area vs NDD, decline), A0",,,,,,,,0.875,0.6902093005390304
+"SO mean R² (area vs NDD, decline), S1",,,,,,,,0.875,0.9401337742177628

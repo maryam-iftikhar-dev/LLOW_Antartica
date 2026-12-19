@@ -1,0 +1,6 @@
+# downloaded satellite cache (several GB) and run artefacts
+work/
+*.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
