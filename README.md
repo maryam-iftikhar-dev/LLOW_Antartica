@@ -18,6 +18,17 @@ from `results/` by `code/make_tables.py`; the full set is in [`results/tables.md
 > from the paper's numbers therefore mix method effects with label differences.
 
 ---
+ 
+## What this project contains
+ 
+The work has three parts:
+ 
+| Part | What it is | Where |
+|---|---|---|
+| **1. Reimplementation** | The paper's full workflow rebuilt from scratch: U-Net land cover on Landsat → BFS landlocked filter → potential LLOW mask → random forest (RF) on Sentinel-1; plus the paper's time series and degree-day analysis. It is evaluated with the **paper's own protocol**, so the numbers are comparable with the paper's. | §3.1, §5 |
+| **2. Critical evaluation** | Checks the paper does not do: a **strict, leakage-free protocol**, a training-free Otsu baseline, oracle ceilings (perfect water detection), a whole-area check and bootstrap confidence intervals. | §3.2, §5 |
+| **3. Improvement (S1)** | One pre-registered change: the paper's random forest is replaced by an **Otsu threshold recomputed on every Sentinel-1 scene**, inside the paper's potential mask. The G, R and H variants are *ablations* of S1, not separate improvements. | §3.3, §5.2 |
+ 
 
 ## 1. Key findings
 
