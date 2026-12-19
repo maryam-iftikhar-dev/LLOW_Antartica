@@ -101,7 +101,6 @@ LLOW_Antarctica_reimplementation/
 ├── figures/                  the 9 figures written by the run
 ├── results/                  every CSV/JSON written by the run, plus
 │   ├── tables.md                       all result tables (generated)
-│   ├── strengths_weaknesses_report.pdf 2-page report (+ .md source)
 │   └── DATA_reference.md               data sources, study areas, reference-label rule
 ├── LLOW_UNet_RF_Antarctica_Kaggle.ipynb   executed Kaggle notebook (with outputs)
 └── README.md
