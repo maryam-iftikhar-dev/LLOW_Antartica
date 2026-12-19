@@ -11,11 +11,9 @@ This repository does four things:
 
 **Every number below comes from one full Kaggle GPU run** of [`LLOW_UNet_RF_Antarctica_Kaggle.ipynb`](LLOW_UNet_RF_Antarctica_Kaggle.ipynb)
 (executed, with outputs; total runtime 4.39 h), whose outputs are in `results/` and `figures/`. The tables are generated
-from `results/` by `code/make_tables.py`; the full set is in [`results/tables.md`](results/tables.md). A 2-page
-strengths-and-weaknesses report is in [`results/strengths_weaknesses_report.pdf`](results/strengths_weaknesses_report.pdf).
+from `results/` by `code/make_tables.py`; the full set is in [`results/tables.md`](results/tables.md). 
 
-> **Read this first.** The authors released neither code nor labels: no repository or Papers-with-Code entry was found,
-> and their TPDC dataset is "apply for access". All scores here are measured against **our own reference labels**,
+> The authors released neither code nor labels: no repository or Papers-with-Code entry was found. All scores here are measured against **our own reference labels**,
 > derived from Sentinel-2 with a fixed rule (see [`results/DATA_reference.md`](results/DATA_reference.md)). Differences
 > from the paper's numbers therefore mix method effects with label differences.
 
